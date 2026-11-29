@@ -1,0 +1,49 @@
+# Secrets and env (keep committed examples)
+.env*
+!.env.example
+
+# Dependencies and build output
+node_modules/
+dist/
+dist-ssr/
+build/
+out/
+coverage/
+*.local
+
+# Runtime / local data
+data/
+.data/
+*.dpapi
+*.log
+logs/
+
+# Backups and archives
+*.bak
+*.backup
+backups/
+*.zip
+*.7z
+*.rar
+
+# Local scratch (old e2e stubs; not product source)
+sourcebound-app/scratch/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.idea
+.vscode/*
+!.vscode/extensions.json
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Preexisting brand/copy leftovers in this folder (not part of the two app trees)
+/banner-*.png
+/live-*.jpg
+/logo-circuit-s.jpg
+/profile-400x400.png
+/x-account.txt

@@ -1,0 +1,28 @@
+# Secrets and env
+.env*
+!.env.example
+
+# Deps and build
+node_modules
+dist
+build
+*.local
+
+# Runtime data (admin secret, logs, local state)
+data
+.data
+*.dpapi
+*.log
+
+# Backups
+*.bak
+*.backup
+backups/
+*.zip
+*.7z
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.idea
+.vscode/*

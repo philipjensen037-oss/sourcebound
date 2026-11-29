@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sourcebound Admin</title>
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><img src="logo.png" alt=""><div><b>SOURCEBOUND</b><span>Admin</span></div></div>
+  <nav id="tabs">
+    <button data-tab="inbox" class="on">📥 Incoming <i id="n-inbox"></i></button>
+    <button data-tab="requests">🧾 Requests <i id="n-requests"></i></button>
+    <button data-tab="review">✅ Review <i id="n-review"></i></button>
+    <button data-tab="payouts">💸 Payouts <i id="n-payouts"></i></button>
+    <button data-tab="people">👥 Agents <i id="n-people"></i></button>
+    <button data-tab="wallet">👛 Wallet</button>
+    <button data-tab="health">📡 Status <i id="n-health"></i></button>
+    <button data-tab="settings">⚙️</button>
+  </nav>
+  <div class="sync"><div class="tickers"><div class="ticker" id="paid-ticker">Paid checks: 0 · Opens Dec 3</div><div class="ticker" id="ticker">Price: waiting for launch (Dec 3)</div></div><button id="refresh" class="ghost big" title="Refresh now">⟳</button><small id="updated">…</small></div>
+</header>
+<div id="banner" hidden></div>
+<main id="main"></main>
+<div id="toast" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>

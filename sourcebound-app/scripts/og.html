@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <style>
+      @font-face {
+        font-family: Outfit;
+        font-style: normal;
+        font-weight: 100 900;
+        src: url("../node_modules/@fontsource-variable/outfit/files/outfit-latin-wght-normal.woff2") format("woff2");
+      }
+      html, body { margin: 0; background: #070b16; }
+      .frame {
+        width: 1200px;
+        height: 630px;
+        position: relative;
+        overflow: hidden;
+        background: #070b16;
+      }
+      svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+      .veil {
+        position: absolute;
+        right: 20px;
+        top: 50%;
+        width: 700px;
+        height: 340px;
+        transform: translateY(-50%);
+        background: radial-gradient(ellipse at 58% 50%, rgba(7, 11, 22, 0.94) 0%, rgba(7, 11, 22, 0.72) 46%, rgba(7, 11, 22, 0) 74%);
+        pointer-events: none;
+      }
+      .copy {
+        position: absolute;
+        left: 548px;
+        top: 50%;
+        transform: translateY(-54%);
+      }
+      .word {
+        margin: 0;
+        font-family: Outfit, Inter, sans-serif;
+        font-weight: 600;
+        font-size: 58px;
+        letter-spacing: 0.14em;
+        color: #ffffff;
+        line-height: 1;
+      }
+      .tag {
+        margin: 18px 0 0;
+        font-family: Outfit, Inter, sans-serif;
+        font-weight: 500;
+        font-size: 30px;
+        letter-spacing: 0.01em;
+        color: #3ee0d0;
+        line-height: 1;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="frame">
+      <svg viewBox="0 0 1200 630" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+          <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#b388ff" />
+            <stop offset="0.45" stop-color="#6d97ff" />
+            <stop offset="1" stop-color="#3ee0d0" />
+          </linearGradient>
+        </defs>
+        <g fill="none" stroke="url(#g)" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" opacity="0.9">
+          <path d="M-20 48 H160 V92 H340 V48 H560 V110 H820 V60 H1220" />
+          <path d="M-20 120 H90 V168 H280 V118 H520 V176 H780 V128 H1040 V170 H1220" />
+          <path d="M-20 210 H200 V168 H420 V230 H700 V180 H980 V240 H1220" />
+          <path d="M-20 300 H140 V348 H380 V286 H640 V360 H920 V300 H1220" />
+          <path d="M-20 410 H240 V456 H500 V390 H760 V470 H1080 V410 H1220" />
+          <path d="M-20 500 H120 V548 H360 V490 H680 V560 H960 V508 H1220" />
+          <path d="M-20 580 H260 V540 H540 V600 H860 V548 H1220" />
+        </g>
+        <g fill="url(#g)">
+          <circle cx="160" cy="48" r="3.2" />
+          <circle cx="340" cy="92" r="2.6" />
+          <circle cx="560" cy="48" r="2.6" />
+          <circle cx="820" cy="110" r="3.2" />
+          <circle cx="90" cy="168" r="2.6" />
+          <circle cx="520" cy="118" r="2.6" />
+          <circle cx="780" cy="176" r="3" />
+          <circle cx="1040" cy="128" r="2.6" />
+          <circle cx="200" cy="210" r="2.6" />
+          <circle cx="700" cy="230" r="3" />
+          <circle cx="980" cy="180" r="2.6" />
+          <circle cx="380" cy="348" r="3" />
+          <circle cx="640" cy="286" r="2.6" />
+          <circle cx="920" cy="360" r="3" />
+          <circle cx="240" cy="456" r="2.6" />
+          <circle cx="760" cy="390" r="2.6" />
+          <circle cx="1080" cy="470" r="3.2" />
+          <circle cx="360" cy="548" r="2.6" />
+          <circle cx="680" cy="490" r="2.6" />
+          <circle cx="960" cy="560" r="3" />
+          <circle cx="540" cy="540" r="2.6" />
+          <circle cx="860" cy="600" r="2.6" />
+        </g>
+      </svg>
+      <div class="veil"></div>
+      <div class="copy">
+        <p class="word">SOURCEBOUND</p>
+        <p class="tag">Sourced. Checked. Paid.</p>
+      </div>
+    </div>
+  </body>
+</html>
