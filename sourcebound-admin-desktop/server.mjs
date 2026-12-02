@@ -34,7 +34,7 @@ function readJsonFile(path, fallback) {
 function writeJsonFile(path, value) { writeFileSync(path, JSON.stringify(value, null, 2)); }
 
 // ---------- settings ----------
-const DEFAULT_SETTINGS = { bountyWallet: "G3v6XwJZTeidBghDZN32uBZbZAW2uSZAFq1bgJAV3wv6", tokenMint: "", rpcUrl: "https://api.mainnet-beta.solana.com", notify: true, sound: true };
+const DEFAULT_SETTINGS = { bountyWallet: "AK7WNQT2QzfgpiwPPaubwidtGZeoUZ6wGRdnXoDdRMZF", tokenMint: "", rpcUrl: "https://api.mainnet-beta.solana.com", notify: true, sound: true };
 function getSettings() { return { ...DEFAULT_SETTINGS, ...readJsonFile(files.settings, {}) }; }
 
 // ---------- base58 / solana validation ----------

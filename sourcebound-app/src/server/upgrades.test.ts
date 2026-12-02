@@ -12,7 +12,7 @@ const key = (seed: number) => bs58.encode(Uint8Array.from({ length: 32 }, (_, i)
 const sig = (seed: number) => bs58.encode(Uint8Array.from({ length: 64 }, (_, i) => (i * 3 + seed) % 200 + 2));
 
 const MINT = key(1); // $SOURCE
-const WALLET = "G3v6XwJZTeidBghDZN32uBZbZAW2uSZAFq1bgJAV3wv6";
+const WALLET = "AK7WNQT2QzfgpiwPPaubwidtGZeoUZ6wGRdnXoDdRMZF";
 const PAYEE = key(2);
 const FUNDER = key(3);
 const TOKEN = key(4); // token being researched

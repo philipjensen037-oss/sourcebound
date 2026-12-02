@@ -17,4 +17,4 @@ The window can only call the admin routes listed in `ADMIN_ALLOW` in server.mjs 
 
 Never holds or asks for a private key or seed phrase and never sends tokens. Payouts are sent by hand in Phantom, then marked paid with the tx signature.
 
-Install on PC: copy this folder to `C:\Users\edwar\SourceboundAdmin`, run `powershell -ExecutionPolicy Bypass -File install.ps1`.
+Install on PC: copy this folder to `C:\Users\YourName\SourceboundAdmin`, run `powershell -ExecutionPolicy Bypass -File install.ps1`.
