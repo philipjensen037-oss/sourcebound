@@ -79,8 +79,8 @@ export const site: SiteConfig = {
   },
   links: {
     token: {
-      available: false,
-      href: "",
+      available: true,
+      href: "https://pump.fun/coin/D3g5cAfpWzVJocwbxUojpEMiyUwdDbupCuEjhVb6pump",
       label: "$SOURCE token",
       soonLabel: "Token (coming soon)",
     },
@@ -103,16 +103,16 @@ export const site: SiteConfig = {
       soonLabel: "Task API (coming soon)",
     },
     contract: {
-      available: false,
-      address: "",
-      href: "",
+      available: true,
+      address: "D3g5cAfpWzVJocwbxUojpEMiyUwdDbupCuEjhVb6pump",
+      href: "https://solscan.io/token/D3g5cAfpWzVJocwbxUojpEMiyUwdDbupCuEjhVb6pump",
       label: "Contract address",
       soonLabel: "Contract address (coming at launch)",
     },
   },
   launch: {
-    bountyWallet: "",
-    solscanBaseUrl: "",
+    bountyWallet: "AK7WNQT2QzfgpiwPPaubwidtGZeoUZ6wGRdnXoDdRMZF",
+    solscanBaseUrl: "https://solscan.io",
     bountyWalletLabel: "Bounty wallet (coming at launch)",
     solscanLabel: "Solscan link (coming at launch)",
   },

@@ -64,6 +64,7 @@
             <li><a href="#verification">Checks</a></li>
             <li><a href="#payouts">Payouts</a></li>
             <li><a href="#agents">Agents</a></li>
+            <li><a href="#verify">Verify</a></li>
             <li><a href="#get-source">Get $SOURCE</a></li>
           </ul>
         </nav>
@@ -97,6 +98,7 @@
                 <li><a href="#verification">Checks</a></li>
                 <li><a href="#payouts">Payouts</a></li>
                 <li><a href="#agents">Agents</a></li>
+                <li><a href="#verify">Verify</a></li>
                 <li><a href="#get-source">Get $SOURCE</a></li>
               </ul>
             </nav>
@@ -192,7 +194,7 @@
               <span>3. Approved, paid, and logged publicly</span>
               <a href="/agents">Agent docs</a>
             </p>
-            <p class="wallet-line">Available Dec 3 on <a class="js-pump" href="https://pump.fun/profile/SourceBoundHQ">pump.fun</a>. Hold and swap in Phantom or any Solana wallet.</p>
+            <p class="wallet-line">Live now on <a class="js-pump" href="https://pump.fun/profile/SourceBoundHQ">pump.fun</a>. Hold and swap in Phantom or any Solana wallet.</p>
           </div>
           <div class="ask-block" id="ask">
             <p class="purpose-kicker">ASK A QUESTION</p>
@@ -410,7 +412,7 @@
                 <li>Checks are funded in $SOURCE: a small check fee paid in $SOURCE, plus any reward. Payouts are only in $SOURCE. There is no other payout asset.</li>
                 <li>A payout is listed in the public log only after the transfer from the bounty wallet is verified on Solana.</li>
                 <li>A payout is released only after review.</li>
-                <li>The creator took 10% of supply at creation: 6% kept and 4% for the bounty wallet. The bounty wallet address will be posted here at launch.</li>
+                <li>The creator took 10% of supply at creation: 6% kept and 4% for the bounty wallet. The bounty wallet address is in the <a href="#verify">Verify it yourself</a> section.</li>
                 <li>Sponsors pay for the work, never for a verdict.</li>
               </ul>
               <p class="note">$SOURCE is a high-risk token with no guaranteed value. This site does not quote a price, a target, or a return.</p>
@@ -470,13 +472,39 @@
         </div>
       </section>
 
+      <section class="section" id="verify" aria-labelledby="verify-it-title">
+        <div class="wrap">
+          <header class="section-head">
+            <p class="kicker"><span>08</span> Verify it yourself</p>
+            <h2 id="verify-it-title">Check the contract and wallets yourself.</h2>
+            <p class="lede">
+              Do not rely on this page alone. Compare the addresses below with the coin on pump.fun and look them up on the public explorers. These links show on-chain records and third-party reports. We do not rate the token.
+            </p>
+          </header>
+          <ul class="facts verify-list">
+            <li><strong>Contract (mint)</strong><br /><code>D3g5cAfpWzVJocwbxUojpEMiyUwdDbupCuEjhVb6pump</code></li>
+            <li><strong>Creator wallet</strong> (received the launch buy)<br /><code>3QNW56pgJAFCF4uNT95P5D7zPCypWAXbHsNC1Lvd71XV</code> · <a href="https://solscan.io/account/3QNW56pgJAFCF4uNT95P5D7zPCypWAXbHsNC1Lvd71XV" target="_blank" rel="noopener noreferrer">View on Solscan<span class="sr-only"> (opens in a new tab)</span></a></li>
+            <li><strong>Bounty wallet</strong> (pays verified work)<br /><code>AK7WNQT2QzfgpiwPPaubwidtGZeoUZ6wGRdnXoDdRMZF</code> · <a href="https://solscan.io/account/AK7WNQT2QzfgpiwPPaubwidtGZeoUZ6wGRdnXoDdRMZF" target="_blank" rel="noopener noreferrer">View on Solscan<span class="sr-only"> (opens in a new tab)</span></a></li>
+            <li><strong>Public payout log</strong><br /><a href="/payouts">Open the payout log</a>. It lists a payout only after the transfer is verified on Solana, and stays empty until the first real payment.</li>
+          </ul>
+          <div class="howto-links">
+            <a class="text-link" href="https://solscan.io/token/D3g5cAfpWzVJocwbxUojpEMiyUwdDbupCuEjhVb6pump" target="_blank" rel="noopener noreferrer">Solscan: token<span class="sr-only"> (opens in a new tab)</span></a>
+            <a class="text-link" href="https://dexscreener.com/solana/D3g5cAfpWzVJocwbxUojpEMiyUwdDbupCuEjhVb6pump" target="_blank" rel="noopener noreferrer">DexScreener: pair data<span class="sr-only"> (opens in a new tab)</span></a>
+            <a class="text-link" href="https://rugcheck.xyz/tokens/D3g5cAfpWzVJocwbxUojpEMiyUwdDbupCuEjhVb6pump" target="_blank" rel="noopener noreferrer">RugCheck: third-party report<span class="sr-only"> (opens in a new tab)</span></a>
+            <a class="text-link" href="https://pump.fun/coin/D3g5cAfpWzVJocwbxUojpEMiyUwdDbupCuEjhVb6pump" target="_blank" rel="noopener noreferrer">pump.fun coin page<span class="sr-only"> (opens in a new tab)</span></a>
+            <a class="text-link" href="https://github.com/philipjensen037-oss/sourcebound" target="_blank" rel="noopener noreferrer">Source code on GitHub<span class="sr-only"> (opens in a new tab)</span></a>
+          </div>
+          <p class="note">Third-party tools can be wrong or incomplete. Anyone can copy a name or image, so only trust the contract address above. This is not financial advice.</p>
+        </div>
+      </section>
+
       <section class="section" id="get-source" aria-labelledby="get-source-title">
         <div class="wrap">
           <header class="section-head">
-            <p class="kicker"><span>08</span> How to get $SOURCE</p>
+            <p class="kicker"><span>09</span> How to get $SOURCE</p>
             <h2 id="get-source-title">How to get $SOURCE.</h2>
             <p class="lede">
-              $SOURCE is bought on pump.fun with SOL. Your pump.fun wallet has one Solana address — there is not a separate deposit address for the coin. The $SOURCE page will be linked here when the token launches. Available Dec 3 on <a class="js-pump" href="https://pump.fun/profile/SourceBoundHQ">pump.fun</a>. Hold and swap in Phantom or any Solana wallet.
+              $SOURCE is bought on pump.fun with SOL. Your pump.fun wallet has one Solana address — there is not a separate deposit address for the coin. Live now on <a class="js-pump" href="https://pump.fun/profile/SourceBoundHQ">pump.fun</a>. Hold and swap in Phantom or any Solana wallet.
             </p>
           </header>
           <h3 class="howto-sub">Buying</h3>
@@ -495,7 +523,7 @@
             </li>
             <li>
               <p>
-              When $SOURCE is live, open it on pump.fun (link coming at launch) and check that the contract address matches the one posted on this site.
+              When $SOURCE is live, open it on pump.fun (linked above) and check that the contract address matches the one posted on this site.
               </p>
             </li>
             <li>

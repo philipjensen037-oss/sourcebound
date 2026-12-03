@@ -138,7 +138,7 @@ function showBountyWallet(address: string, href = ""): void {
   });
 }
 
-showBountyWallet(site.launch.bountyWallet);
+showBountyWallet(site.launch.bountyWallet, `${site.launch.solscanBaseUrl}/account/${site.launch.bountyWallet}`);
 
 void (async () => {
   try {
@@ -158,7 +158,7 @@ void (async () => {
     }
     const wallet = "bountyWallet" in data ? data.bountyWallet : "";
     if (typeof wallet === "string" && wallet.trim() !== "") {
-      showBountyWallet(wallet);
+      showBountyWallet(wallet, `${site.launch.solscanBaseUrl}/account/${wallet.trim()}`);
     }
   } catch {
     // The static placeholder stays in place when the API is not running.
